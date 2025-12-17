@@ -1,0 +1,12 @@
+{
+  "per_page": 20,
+  "days": 30,
+  "sources": [
+    "github"
+  ],
+  "max_depth": 1,
+  "cache_size": 100,
+  "cache_age": 7,
+  "github_token": "",
+  "is_logged_in": false
+}
